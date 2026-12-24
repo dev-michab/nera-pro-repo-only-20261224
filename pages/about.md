@@ -13,4 +13,4 @@ Tell your readers who you are and what you write about. This page is
 ## Contact
 
 Say how readers can reach you, for example by email or on the social profile
-linked in the footer.
+linked in the footer. Edited before publishing.
